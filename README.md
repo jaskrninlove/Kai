@@ -60,7 +60,7 @@ kai_bot/
 ### 1) Install
 
 ```bash
-git clone <your-kai-repo-url>
+git clone https://github.com/jaskrninlove/Kai.git
 cd kai_bot
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
