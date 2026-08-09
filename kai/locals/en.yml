@@ -1,0 +1,114 @@
+start:
+  welcome: |-
+    <b>Kai is here.</b> :gift:
+
+    Hey {name}, I'm Kai — the friend who actually listens and gets it. Bestfriend comfort, caring partner warmth, and a sharp mind for real talk — all in one place :wave:
+
+    <b>Vibe:</b> sweet and respectful, emotional support, real answers.
+    <b>Boundary:</b> sweet talk is welcome, explicit or unsafe content isn't.
+
+    Tap a button below or just send a message :here:
+
+panels:
+  home: |-
+    <b>Kai is here.</b> :gift:
+
+    Hey {name}, I'm Kai — the friend who actually listens and gets it. Bestfriend comfort, caring partner warmth, and a sharp mind for real talk — all in one place :wave:
+
+    <b>Vibe:</b> sweet and respectful, emotional support, real answers.
+    <b>Boundary:</b> sweet talk is welcome, explicit or unsafe content isn't.
+
+    Tap a button below or just send a message :here:
+  chatmode: |-
+    <b>Chat Mode</b> :chat:
+
+    In a private chat, just message directly. In a group, reply to or mention Kai so it doesn't feel spammy.
+  
+  group_start: |-
+    :wave: <b>Kai is online.</b>
+
+    :clock: <b>Uptime:</b> {uptime}
+    :check: <b>Status:</b> Ready
+
+prompts:
+  soft: "Let's keep it soft and calm tonight :wave: What's on your mind?"
+  funny: "Okay, funny mode on :chat: What's the scene?"
+  caring: "Caring mode activated :heart: I'm listening, take your time."
+  memory_cleared: "Memory cleared. Fresh start! :teady:"
+
+
+buttons:
+  add_me: "Add Me in Your Chat"
+  help: "Help & Commands"
+  support: "Support"
+  updates: "Updates"
+  owner: "Owner"
+  home: "Home"
+  prev: "Prev"
+  next: "Next"
+  soft_mood: "Soft Mood"
+  funny_mood: "Funny Mood"
+  caring_mood: "Caring Mood"
+  reset_memory: "Reset Memory"
+
+commands:
+  ping:
+    title: ":rocket: Kai Status"
+  stats:
+    title: ":chart: Kai Owner Stats"
+  owner_only: ":warning: This is an owner-only command."
+  my_id:
+    title: ":id: Your IDs"
+
+checkin:
+  title: ":calendar: Daily Check-in"
+  success: ":sparkle: Check-in done! Streak: <b>{streak}</b> day(s) :fire:"
+  new_record: ":trophy: New personal best streak! <b>{streak}</b> days"
+  already: ":check: You've already checked in today. Come back tomorrow :moon:"
+  reward: ":money: Reward: +$<b> {amount}\n:coin: </b>Total Balance: $<b>{balance}</b>"
+  
+
+
+help:
+  header: ":book: Help Center"
+  pages:
+    - title: "Commands"
+      icon: ":sparkle:"
+      items:
+        - ["/start", "Wake Kai up"]
+        - ["/help", "Open this help center"]
+        - ["/ping", "Check response speed"]
+        - ["/resetmemory", "Clear your chat memory"]
+        - ["/stats", "Bot statistics (owner)"]
+      footer: "Just send a message anytime — Kai's always listening."
+    - title: "Charm Battle Arena"
+      icon: ":fire:"
+      items:
+        - ["/flirt", "Reply to someone — Kai flirts with them (group only)"]
+        - ["/shayari", "Reply to someone — Kai writes them a shayari"]
+        - ["/steal [amount]", "Reply + steal that amount from someone"]
+        - ["/send [amount]", "Send money to someone (reply or @username)"]
+        - ["/shield", "Buy 2h protection for $200"]
+        - ["/wallet", "Check balance and total stolen"]
+        - ["/profile", "View your profile"]
+        - ["/leaderboard", "Charm Top / Richest / Chat Top / Global Chat"]
+      footer: "New users start with $500. Balances can't be stolen below $100."
+    - title: "Party Games"
+      icon: ":fire:"
+      items:
+        - ["/trust [amount]", "Reply to challenge someone — Prisoner's Dilemma"]
+        - ["/bid [amount]", "Bid on Kai's active auction item"]
+      footer: "Trust Game: cooperate or betray. Auctions are started by the owner."
+    - title: "Referrals & Coupons"
+      icon: ":gift:"
+      items:
+        - ["/invite", "Get your referral link + milestone progress"]
+        - ["/redeem [code]", "Redeem a coupon code"]
+      footer: "Refer friends for big milestone bonuses — check /invite for details."
+    - title: "Daily Check-in"
+      icon: ":calendar:"
+      items:
+        - ["/checkin", "Check in once a day, build your streak"]
+      footer: "Miss a day and your streak resets — come back daily!"
+ 
+      
